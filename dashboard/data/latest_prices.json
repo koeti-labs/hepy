@@ -2,7 +2,7 @@
   "date": "2026-12-08",
   "prices": [
     {
-      "id": 7730,
+      "id": 7767,
       "date": "2026-12-08",
       "supermarket": "arete",
       "product_key": "aceite_girasol_900ml",
@@ -12,7 +12,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7727,
+      "id": 7764,
       "date": "2026-12-08",
       "supermarket": "arete",
       "product_key": "arroz_1kg",
@@ -22,7 +22,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7731,
+      "id": 7768,
       "date": "2026-12-08",
       "supermarket": "arete",
       "product_key": "azucar_1kg",
@@ -32,7 +32,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7734,
+      "id": 7771,
       "date": "2026-12-08",
       "supermarket": "arete",
       "product_key": "cafe_molido_500g",
@@ -42,7 +42,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7738,
+      "id": 7775,
       "date": "2026-12-08",
       "supermarket": "arete",
       "product_key": "lavandina_1l",
@@ -52,7 +52,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7733,
+      "id": 7770,
       "date": "2026-12-08",
       "supermarket": "arete",
       "product_key": "mandioca_1kg",
@@ -62,7 +62,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7732,
+      "id": 7769,
       "date": "2026-12-08",
       "supermarket": "arete",
       "product_key": "papa_1kg",
@@ -72,7 +72,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7728,
+      "id": 7765,
       "date": "2026-12-08",
       "supermarket": "arete",
       "product_key": "yerba_mate_1kg",
@@ -82,7 +82,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7735,
+      "id": 7772,
       "date": "2026-12-08",
       "supermarket": "arete",
       "product_key": "yogur_bebible_1l",
@@ -92,7 +92,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7725,
+      "id": 7762,
       "date": "2026-12-08",
       "supermarket": "biggie",
       "product_key": "mandioca_1kg",
@@ -102,7 +102,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7715,
+      "id": 7753,
       "date": "2026-12-08",
       "supermarket": "casa_rica",
       "product_key": "aceite_girasol_900ml",
@@ -112,7 +112,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7716,
+      "id": 7754,
       "date": "2026-12-08",
       "supermarket": "casa_rica",
       "product_key": "azucar_1kg",
@@ -132,17 +132,17 @@
       "is_outlier": 0
     },
     {
-      "id": 7721,
+      "id": 7758,
       "date": "2026-12-08",
       "supermarket": "casa_rica",
       "product_key": "jabon_tocador_unidad",
-      "product_name": "JABON DE TOCADOR C2 HUMEC 125G- LECHE DE ALMENDRA",
-      "price": 7200.0,
-      "url": "https://www.casarica.com.py/jabon-de-tocador-c2-humec-125g-leche-de-almendra-p41153",
+      "product_name": "JABON DE TOCADOR BERRIES COCO CAVALLARO 100GR",
+      "price": 6700.0,
+      "url": "https://www.casarica.com.py/jabon-de-tocador-berries-coco-cavallaro-100gr-p39015",
       "is_outlier": 0
     },
     {
-      "id": 7723,
+      "id": 7760,
       "date": "2026-12-08",
       "supermarket": "casa_rica",
       "product_key": "lavandina_1l",
@@ -152,7 +152,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7717,
+      "id": 7755,
       "date": "2026-12-08",
       "supermarket": "casa_rica",
       "product_key": "mandioca_1kg",
@@ -162,17 +162,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7722,
-      "date": "2026-12-08",
-      "supermarket": "casa_rica",
-      "product_key": "pasta_dental_90g",
-      "product_name": "PASTA DENTAL CLOSE UP MENTOL PARADISE 90GR.",
-      "price": 6700.0,
-      "url": "https://www.casarica.com.py/pasta-dental-close-up-mentol-paradise-90gr-p36454",
-      "is_outlier": 0
-    },
-    {
-      "id": 7718,
+      "id": 7756,
       "date": "2026-12-08",
       "supermarket": "casa_rica",
       "product_key": "sal_fina_1kg",
@@ -182,7 +172,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7714,
+      "id": 7752,
       "date": "2026-12-08",
       "supermarket": "casa_rica",
       "product_key": "yerba_mate_1kg",
@@ -192,7 +182,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7720,
+      "id": 7757,
       "date": "2026-12-08",
       "supermarket": "casa_rica",
       "product_key": "yogur_bebible_1l",
@@ -202,7 +192,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7741,
+      "id": 7778,
       "date": "2026-12-08",
       "supermarket": "los_jardines",
       "product_key": "aceite_girasol_900ml",
@@ -212,7 +202,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7742,
+      "id": 7779,
       "date": "2026-12-08",
       "supermarket": "los_jardines",
       "product_key": "azucar_1kg",
@@ -222,7 +212,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7746,
+      "id": 7783,
       "date": "2026-12-08",
       "supermarket": "los_jardines",
       "product_key": "cafe_molido_500g",
@@ -232,7 +222,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7743,
+      "id": 7780,
       "date": "2026-12-08",
       "supermarket": "los_jardines",
       "product_key": "harina_trigo_1kg",
@@ -242,7 +232,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7748,
+      "id": 7785,
       "date": "2026-12-08",
       "supermarket": "los_jardines",
       "product_key": "jabon_tocador_unidad",
@@ -252,7 +242,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7751,
+      "id": 7788,
       "date": "2026-12-08",
       "supermarket": "los_jardines",
       "product_key": "lavandina_1l",
@@ -262,7 +252,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7744,
+      "id": 7781,
       "date": "2026-12-08",
       "supermarket": "los_jardines",
       "product_key": "mandioca_1kg",
@@ -272,7 +262,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7750,
+      "id": 7787,
       "date": "2026-12-08",
       "supermarket": "los_jardines",
       "product_key": "pasta_dental_90g",
@@ -282,7 +272,7 @@
       "is_outlier": 0
     },
     {
-      "id": 7745,
+      "id": 7782,
       "date": "2026-12-08",
       "supermarket": "los_jardines",
       "product_key": "sal_fina_1kg",
