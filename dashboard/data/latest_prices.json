@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "prices": [
     {
-      "id": 7951,
-      "date": "2026-12-14",
+      "id": 7988,
+      "date": "2026-12-15",
       "supermarket": "arete",
       "product_key": "aceite_girasol_900ml",
       "product_name": "ACEITE CAÑUELAS GIRASOL 900 ML",
@@ -12,8 +12,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7948,
-      "date": "2026-12-14",
+      "id": 7985,
+      "date": "2026-12-15",
       "supermarket": "arete",
       "product_key": "arroz_1kg",
       "product_name": "ARROZ GORRO BLANCO PARBOLIZADO 1KG",
@@ -22,8 +22,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7952,
-      "date": "2026-12-14",
+      "id": 7989,
+      "date": "2026-12-15",
       "supermarket": "arete",
       "product_key": "azucar_1kg",
       "product_name": "AZUCAR AZPA 1KG",
@@ -32,8 +32,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7955,
-      "date": "2026-12-14",
+      "id": 7992,
+      "date": "2026-12-15",
       "supermarket": "arete",
       "product_key": "cafe_molido_500g",
       "product_name": "CAFE DALLMAYR MOLIDO ETHIOPIA 500GR",
@@ -42,18 +42,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7959,
-      "date": "2026-12-14",
-      "supermarket": "arete",
-      "product_key": "lavandina_1l",
-      "product_name": "LAVANDINA PULOIL 1LITRO",
-      "price": 4850.0,
-      "url": "https://www.arete.com.py/lavandina-puloil-1litro-p194005",
-      "is_outlier": 0
-    },
-    {
-      "id": 7954,
-      "date": "2026-12-14",
+      "id": 7991,
+      "date": "2026-12-15",
       "supermarket": "arete",
       "product_key": "mandioca_1kg",
       "product_name": "MANDIOCA AGRO LIBRE ENVASADA PELADA DE 1Kg.",
@@ -62,8 +52,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7953,
-      "date": "2026-12-14",
+      "id": 7990,
+      "date": "2026-12-15",
       "supermarket": "arete",
       "product_key": "papa_1kg",
       "product_name": "PAPAS MC CAIN GOLDEN LONG 1KG",
@@ -72,8 +62,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7958,
-      "date": "2026-12-14",
+      "id": 7995,
+      "date": "2026-12-15",
       "supermarket": "arete",
       "product_key": "pasta_dental_90g",
       "product_name": "PACK ORAL-B PASTA DENTAL 3D WHITE 90G",
@@ -82,8 +72,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7949,
-      "date": "2026-12-14",
+      "id": 7986,
+      "date": "2026-12-15",
       "supermarket": "arete",
       "product_key": "yerba_mate_1kg",
       "product_name": "YERBA MATE TARAGUI C/PALO ROJA 1kg.",
@@ -92,8 +82,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7956,
-      "date": "2026-12-14",
+      "id": 7993,
+      "date": "2026-12-15",
       "supermarket": "arete",
       "product_key": "yogur_bebible_1l",
       "product_name": "YOGUR ENTERO DOÑA ANGELA BEBIBLE BANANA SACHET 1L",
@@ -102,8 +92,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7946,
-      "date": "2026-12-14",
+      "id": 7983,
+      "date": "2026-12-15",
       "supermarket": "biggie",
       "product_key": "mandioca_1kg",
       "product_name": "Mandioca Pelada Congelada Yasy Kañy 1 Kg.",
@@ -112,8 +102,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7936,
-      "date": "2026-12-14",
+      "id": 7973,
+      "date": "2026-12-15",
       "supermarket": "casa_rica",
       "product_key": "aceite_girasol_900ml",
       "product_name": "ACEITE CANUELAS GIRASOL 900ML",
@@ -122,8 +112,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7937,
-      "date": "2026-12-14",
+      "id": 7974,
+      "date": "2026-12-15",
       "supermarket": "casa_rica",
       "product_key": "azucar_1kg",
       "product_name": "AZUCAR BLANCA  ALCOTEC 1KG",
@@ -132,8 +122,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7940,
-      "date": "2026-12-14",
+      "id": 7977,
+      "date": "2026-12-15",
       "supermarket": "casa_rica",
       "product_key": "cafe_molido_500g",
       "product_name": "CAFE CABRALES TORRADO MOLIDO 500GR",
@@ -142,18 +132,18 @@
       "is_outlier": 0
     },
     {
-      "id": 7942,
-      "date": "2026-12-14",
+      "id": 7979,
+      "date": "2026-12-15",
       "supermarket": "casa_rica",
       "product_key": "jabon_tocador_unidad",
-      "product_name": "JABON DE TOCADOR BERRIES COCO CAVALLARO 100GR",
-      "price": 5000.0,
-      "url": "https://www.casarica.com.py/jabon-de-tocador-berries-coco-cavallaro-100gr-p39015",
+      "product_name": "JABON DE TOCADOR C2 HUMEC 125G- LECHE DE ALMENDRA",
+      "price": 7200.0,
+      "url": "https://www.casarica.com.py/jabon-de-tocador-c2-humec-125g-leche-de-almendra-p41153",
       "is_outlier": 0
     },
     {
-      "id": 7944,
-      "date": "2026-12-14",
+      "id": 7981,
+      "date": "2026-12-15",
       "supermarket": "casa_rica",
       "product_key": "lavandina_1l",
       "product_name": "LAVANDINA AYUDIN ANTIPLASH 1LITRO",
@@ -162,8 +152,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7938,
-      "date": "2026-12-14",
+      "id": 7975,
+      "date": "2026-12-15",
       "supermarket": "casa_rica",
       "product_key": "mandioca_1kg",
       "product_name": "ALMIDON NATIVO CODIPSA MANDIOCA 1KG",
@@ -172,8 +162,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7943,
-      "date": "2026-12-14",
+      "id": 7980,
+      "date": "2026-12-15",
       "supermarket": "casa_rica",
       "product_key": "pasta_dental_90g",
       "product_name": "PASTA DENTAL CLOSE UP MENTOL PARADISE 90GR.",
@@ -182,8 +172,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7939,
-      "date": "2026-12-14",
+      "id": 7976,
+      "date": "2026-12-15",
       "supermarket": "casa_rica",
       "product_key": "sal_fina_1kg",
       "product_name": "SAL FINA PRIMICIA YODADA 1KG",
@@ -192,8 +182,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7941,
-      "date": "2026-12-14",
+      "id": 7978,
+      "date": "2026-12-15",
       "supermarket": "casa_rica",
       "product_key": "yogur_bebible_1l",
       "product_name": "YOGUR BEBIBLE CO-OP SACHET COCO 1LT",
@@ -202,8 +192,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7962,
-      "date": "2026-12-14",
+      "id": 7999,
+      "date": "2026-12-15",
       "supermarket": "los_jardines",
       "product_key": "aceite_girasol_900ml",
       "product_name": "ACEITE DE GIRASOL PASSIONE 900ML",
@@ -212,8 +202,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7963,
-      "date": "2026-12-14",
+      "id": 8000,
+      "date": "2026-12-15",
       "supermarket": "los_jardines",
       "product_key": "azucar_1kg",
       "product_name": "AZUCAR AZUKITA ORGANICO 1KG",
@@ -222,8 +212,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7967,
-      "date": "2026-12-14",
+      "id": 8004,
+      "date": "2026-12-15",
       "supermarket": "los_jardines",
       "product_key": "cafe_molido_500g",
       "product_name": "CAFE DALLMAYR HOME BARISTA MOLIDO 500G",
@@ -232,8 +222,18 @@
       "is_outlier": 0
     },
     {
-      "id": 7964,
-      "date": "2026-12-14",
+      "id": 8007,
+      "date": "2026-12-15",
+      "supermarket": "los_jardines",
+      "product_key": "detergente_lavavajilla_750ml",
+      "product_name": "DETERGENTE LAVAVAJILLAS ZITRON FRESH 750 ML",
+      "price": 8750.0,
+      "url": "https://www.losjardinesonline.com.py/detergente-lavavajillas-zitron-fresh-750-ml-p29297",
+      "is_outlier": 0
+    },
+    {
+      "id": 8001,
+      "date": "2026-12-15",
       "supermarket": "los_jardines",
       "product_key": "harina_trigo_1kg",
       "product_name": "HARINA DE TRIGO PASSIONE TIPO 000 - 1 KG",
@@ -242,18 +242,18 @@
       "is_outlier": 0
     },
     {
-      "id": 7969,
-      "date": "2026-12-14",
+      "id": 8006,
+      "date": "2026-12-15",
       "supermarket": "los_jardines",
       "product_key": "jabon_tocador_unidad",
       "product_name": "JABON DE TOCADOR DOVE BLANCO 135 G",
-      "price": 12500.0,
+      "price": 10700.0,
       "url": "https://www.losjardinesonline.com.py/jabon-de-tocador-dove-blanco-135-g-p25679",
       "is_outlier": 0
     },
     {
-      "id": 7972,
-      "date": "2026-12-14",
+      "id": 8009,
+      "date": "2026-12-15",
       "supermarket": "los_jardines",
       "product_key": "lavandina_1l",
       "product_name": "LAVANDINA 6 % BASE BASE 1 LT",
@@ -262,8 +262,18 @@
       "is_outlier": 0
     },
     {
-      "id": 7971,
-      "date": "2026-12-14",
+      "id": 8002,
+      "date": "2026-12-15",
+      "supermarket": "los_jardines",
+      "product_key": "mandioca_1kg",
+      "product_name": "ALMIDON AMELIA DE MANDIOCA 1KG",
+      "price": 10000.0,
+      "url": "https://www.losjardinesonline.com.py/almidon-amelia-de-mandioca-1kg-p13486",
+      "is_outlier": 0
+    },
+    {
+      "id": 8008,
+      "date": "2026-12-15",
       "supermarket": "los_jardines",
       "product_key": "pasta_dental_90g",
       "product_name": "PASTA DENTAL PLUS FRESH ORIGINAL 90GR",
@@ -272,8 +282,8 @@
       "is_outlier": 0
     },
     {
-      "id": 7966,
-      "date": "2026-12-14",
+      "id": 8003,
+      "date": "2026-12-15",
       "supermarket": "los_jardines",
       "product_key": "sal_fina_1kg",
       "product_name": "SAL FINA YODADA MICKEY 1KG",
