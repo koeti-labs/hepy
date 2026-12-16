@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "prices": [
     {
-      "id": 8026,
+      "id": 8063,
       "date": "2026-12-16",
       "supermarket": "arete",
       "product_key": "aceite_girasol_900ml",
@@ -12,7 +12,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8023,
+      "id": 8061,
       "date": "2026-12-16",
       "supermarket": "arete",
       "product_key": "arroz_1kg",
@@ -22,7 +22,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8027,
+      "id": 8064,
       "date": "2026-12-16",
       "supermarket": "arete",
       "product_key": "azucar_1kg",
@@ -32,7 +32,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8030,
+      "id": 8067,
       "date": "2026-12-16",
       "supermarket": "arete",
       "product_key": "cafe_molido_500g",
@@ -42,7 +42,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8029,
+      "id": 8066,
       "date": "2026-12-16",
       "supermarket": "arete",
       "product_key": "mandioca_1kg",
@@ -52,17 +52,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8028,
-      "date": "2026-12-16",
-      "supermarket": "arete",
-      "product_key": "papa_1kg",
-      "product_name": "PAPAS MC CAIN GOLDEN LONG 1KG",
-      "price": 32000.0,
-      "url": "https://www.arete.com.py/papas-mc-cain-golden-long-1kg-p92234",
-      "is_outlier": 0
-    },
-    {
-      "id": 8033,
+      "id": 8070,
       "date": "2026-12-16",
       "supermarket": "arete",
       "product_key": "pasta_dental_90g",
@@ -72,7 +62,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8024,
+      "id": 8062,
       "date": "2026-12-16",
       "supermarket": "arete",
       "product_key": "yerba_mate_1kg",
@@ -82,7 +72,17 @@
       "is_outlier": 0
     },
     {
-      "id": 8021,
+      "id": 8068,
+      "date": "2026-12-16",
+      "supermarket": "arete",
+      "product_key": "yogur_bebible_1l",
+      "product_name": "YOGUR ENTERO DOÑA ANGELA BEBIBLE BANANA SACHET 1L",
+      "price": 8000.0,
+      "url": "https://www.arete.com.py/yogur-entero-dona-angela-bebible-banana-sachet-1l-p467861",
+      "is_outlier": 0
+    },
+    {
+      "id": 8059,
       "date": "2026-12-16",
       "supermarket": "biggie",
       "product_key": "mandioca_1kg",
@@ -92,7 +92,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8011,
+      "id": 8049,
       "date": "2026-12-16",
       "supermarket": "casa_rica",
       "product_key": "aceite_girasol_900ml",
@@ -102,7 +102,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8012,
+      "id": 8050,
       "date": "2026-12-16",
       "supermarket": "casa_rica",
       "product_key": "azucar_1kg",
@@ -112,7 +112,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8015,
+      "id": 8053,
       "date": "2026-12-16",
       "supermarket": "casa_rica",
       "product_key": "cafe_molido_500g",
@@ -122,17 +122,17 @@
       "is_outlier": 0
     },
     {
-      "id": 8017,
+      "id": 8055,
       "date": "2026-12-16",
       "supermarket": "casa_rica",
       "product_key": "jabon_tocador_unidad",
-      "product_name": "JABON DE TOCADOR CAVALLARO COCO CLASICO 100GR.",
-      "price": 6100.0,
-      "url": "https://www.casarica.com.py/jabon-de-tocador-cavallaro-coco-clasico-100gr-p22167",
+      "product_name": "JABON DE TOCADOR C2 HUME 125G VAINILL Y FRUT ROJ",
+      "price": 7200.0,
+      "url": "https://www.casarica.com.py/jabon-de-tocador-c2-hume-125g-vainill-y-frut-roj-p41154",
       "is_outlier": 0
     },
     {
-      "id": 8019,
+      "id": 8057,
       "date": "2026-12-16",
       "supermarket": "casa_rica",
       "product_key": "lavandina_1l",
@@ -142,7 +142,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8013,
+      "id": 8051,
       "date": "2026-12-16",
       "supermarket": "casa_rica",
       "product_key": "mandioca_1kg",
@@ -152,7 +152,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8018,
+      "id": 8056,
       "date": "2026-12-16",
       "supermarket": "casa_rica",
       "product_key": "pasta_dental_90g",
@@ -162,7 +162,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8014,
+      "id": 8052,
       "date": "2026-12-16",
       "supermarket": "casa_rica",
       "product_key": "sal_fina_1kg",
@@ -172,7 +172,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8010,
+      "id": 8048,
       "date": "2026-12-16",
       "supermarket": "casa_rica",
       "product_key": "yerba_mate_1kg",
@@ -182,17 +182,17 @@
       "is_outlier": 0
     },
     {
-      "id": 8016,
+      "id": 8054,
       "date": "2026-12-16",
       "supermarket": "casa_rica",
       "product_key": "yogur_bebible_1l",
       "product_name": "YOGUR BEBIBLE CO-OP SACHET COCO 1LT",
-      "price": 9800.0,
+      "price": 8850.0,
       "url": "https://www.casarica.com.py/yogur-bebible-co-op-sachet-coco-1lt-p39733",
       "is_outlier": 0
     },
     {
-      "id": 8037,
+      "id": 8074,
       "date": "2026-12-16",
       "supermarket": "los_jardines",
       "product_key": "aceite_girasol_900ml",
@@ -202,7 +202,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8038,
+      "id": 8075,
       "date": "2026-12-16",
       "supermarket": "los_jardines",
       "product_key": "azucar_1kg",
@@ -212,7 +212,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8042,
+      "id": 8079,
       "date": "2026-12-16",
       "supermarket": "los_jardines",
       "product_key": "cafe_molido_500g",
@@ -222,7 +222,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8045,
+      "id": 8082,
       "date": "2026-12-16",
       "supermarket": "los_jardines",
       "product_key": "detergente_lavavajilla_750ml",
@@ -232,7 +232,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8039,
+      "id": 8076,
       "date": "2026-12-16",
       "supermarket": "los_jardines",
       "product_key": "harina_trigo_1kg",
@@ -242,7 +242,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8044,
+      "id": 8081,
       "date": "2026-12-16",
       "supermarket": "los_jardines",
       "product_key": "jabon_tocador_unidad",
@@ -252,7 +252,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8047,
+      "id": 8084,
       "date": "2026-12-16",
       "supermarket": "los_jardines",
       "product_key": "lavandina_1l",
@@ -262,7 +262,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8040,
+      "id": 8077,
       "date": "2026-12-16",
       "supermarket": "los_jardines",
       "product_key": "mandioca_1kg",
@@ -272,7 +272,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8046,
+      "id": 8083,
       "date": "2026-12-16",
       "supermarket": "los_jardines",
       "product_key": "pasta_dental_90g",
@@ -282,7 +282,7 @@
       "is_outlier": 0
     },
     {
-      "id": 8041,
+      "id": 8078,
       "date": "2026-12-16",
       "supermarket": "los_jardines",
       "product_key": "sal_fina_1kg",
