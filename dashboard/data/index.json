@@ -5114,6 +5114,31 @@
       "date": "2026-12-26",
       "supermarket": "los_jardines",
       "value": 100.80030625652974
+    },
+    {
+      "date": "2026-12-27",
+      "supermarket": "AGREGADO",
+      "value": 94.96238642524546
+    },
+    {
+      "date": "2026-12-27",
+      "supermarket": "arete",
+      "value": 98.21102370045699
+    },
+    {
+      "date": "2026-12-27",
+      "supermarket": "biggie",
+      "value": 100.0
+    },
+    {
+      "date": "2026-12-27",
+      "supermarket": "casa_rica",
+      "value": 80.83821574399511
+    },
+    {
+      "date": "2026-12-27",
+      "supermarket": "los_jardines",
+      "value": 100.80030625652974
     }
   ]
 }
